@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there 👋 I'm Abdellah
 
-<!--
-**idsabdo/idsabdo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IIoT engineer in training, building the digital nervous system of the factory floor  from sensor to dashboard to decision.
 
-Here are some ideas to get you started:
+- 🏭 **Past work:** [IIoT Predictive Maintenance Platform](#) => OPC UA + MQTT + Node-RED + InfluxDB + Grafana + Python ML anomaly detection, fully Dockerized.
+ 
+   *IIoT digitalization of a mining dragline @ **OCP Group**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+   *Built an Industrial mobile robot with articulated arm.
+
+- 🌱 **Currently learning:** applying predictive maintenance to legacy industrial systems
+- 🎓 **President, Cyborgs Club:** lead instructor for embedded systems/IoT/robotics training; directed workshops and competitions, mentored students and teachers through system design and electronics integration
+- 🤝 **Open to:** IIoT/industrial automation internships and freelance work, OT/IT bridging, predictive maintenance, smart factory systems integration.
+- 📫 **Reach me:** [LinkedIn](https://www.linkedin.com/in/idsaid-abdellah/)(#) · abdeallah.idsaid@gmail.com
+
